@@ -1,0 +1,27 @@
+.certsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  perspective: 1000px;
+}
+
+.certCard {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem !important;
+  background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01));
+  cursor: pointer;
+  transform-style: preserve-3d;
+}
+
+.certIcon {
+  color: #fbbf24;
+}
+
+.certTitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}

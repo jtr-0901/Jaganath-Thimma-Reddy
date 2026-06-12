@@ -1,0 +1,43 @@
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.leadershipCard {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem !important;
+  text-align: center;
+  align-items: center;
+}
+
+.iconWrapper {
+  width: 60px;
+  height: 60px;
+  background: rgba(138, 43, 226, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--electric-purple);
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(138, 43, 226, 0.2);
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.role {
+  color: var(--electric-blue);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}

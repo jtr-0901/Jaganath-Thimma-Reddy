@@ -1,0 +1,100 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+.paletteContainer {
+  position: fixed;
+  top: 15vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 600px;
+  background: rgba(10, 10, 10, 0.9);
+  padding: 0 !important;
+  z-index: 1000;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.1);
+}
+
+.searchHeader {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.searchIcon {
+  color: var(--text-secondary);
+  margin-right: 1rem;
+}
+
+.searchInput {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+}
+
+.escBadge {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.resultsContainer {
+  padding: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.resultsLabel {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0.5rem 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.resultItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  color: var(--text-primary);
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+  font-size: 1rem;
+}
+
+.resultItem:hover {
+  background: var(--electric-blue);
+  color: #000;
+}
+
+.resultItem:hover .resultIcon {
+  color: #000;
+}
+
+.resultIcon {
+  color: var(--text-secondary);
+  margin-right: 1rem;
+}
+
+.noResults {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,158 @@
+.footer {
+  padding: 6rem 0 2rem;
+  background: linear-gradient(to bottom, transparent, rgba(5, 5, 5, 1));
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: 4rem;
+}
+
+.contactContainer {
+  display: flex;
+  gap: 4rem;
+  margin-bottom: 6rem;
+}
+
+.contactInfo {
+  flex: 1;
+}
+
+.title {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.socialItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.socialItem:hover {
+  color: var(--electric-blue);
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.socialItem:hover .iconBox {
+  background: rgba(0, 240, 255, 0.1);
+  border-color: var(--electric-blue);
+  color: var(--electric-blue);
+  transform: translateY(-2px);
+}
+
+.contactForm {
+  flex: 1;
+  padding: 3rem !important;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
+  color: #fff;
+  font-family: var(--font-body);
+  transition: border-color 0.3s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--electric-blue);
+}
+
+.submitBtn {
+  width: 100%;
+  background: linear-gradient(135deg, var(--electric-blue), var(--electric-purple), var(--electric-pink));
+  background-size: 200% auto;
+  animation: gradientShift 5s ease infinite;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+  box-shadow: 0 10px 20px rgba(181, 53, 246, 0.3);
+  border: none;
+}
+
+.submitBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0, 229, 255, 0.4);
+}
+
+.footerBottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 3rem;
+}
+
+.quote {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.author {
+  font-size: 1rem;
+  font-style: normal;
+  color: var(--electric-purple);
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.copyright {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .contactContainer {
+    flex-direction: column;
+  }
+  
+  .contactForm {
+    padding: 2rem !important;
+  }
+}

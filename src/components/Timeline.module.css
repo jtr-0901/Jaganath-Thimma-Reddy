@@ -1,0 +1,111 @@
+.timelineContainer {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--electric-purple), var(--electric-blue), transparent);
+}
+
+.timelineItem {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 50%;
+  position: relative;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.timelineItem:nth-child(odd) {
+  justify-content: flex-start;
+  padding-right: 0;
+  padding-left: 50%;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.timelineDot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background: var(--bg-color);
+  border: 3px solid var(--electric-blue);
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 0 10px var(--glow-blue);
+  transition: all 0.3s ease;
+}
+
+.timelineItem:hover .timelineDot {
+  background: var(--electric-blue);
+  box-shadow: 0 0 20px var(--glow-blue);
+}
+
+.timelineContent {
+  width: 90%;
+  margin: 0 2rem;
+  padding: 1.5rem !important;
+}
+
+.timelineItem:nth-child(even) .timelineContent {
+  text-align: right;
+}
+
+.year {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--electric-purple);
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .timelineLine {
+    left: 20px;
+  }
+  
+  .timelineItem, .timelineItem:nth-child(odd) {
+    justify-content: flex-start;
+    padding-left: 40px;
+    padding-right: 0;
+  }
+  
+  .timelineDot {
+    left: 20px;
+  }
+  
+  .timelineContent {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .timelineItem:nth-child(even) .timelineContent {
+    text-align: left;
+  }
+}
